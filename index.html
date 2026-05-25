@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー - ごはん日和</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      background: #fdf8f3;
+      color: #3a2a1a;
+      line-height: 1.8;
+      font-size: 15px;
+    }
+    header {
+      background: #6b3e1e;
+      color: #fff;
+      padding: 2rem 1.5rem 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.3rem;
+    }
+    header p {
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+    .updated {
+      font-size: 0.82rem;
+      color: #8a6a50;
+      text-align: right;
+      margin-bottom: 2rem;
+    }
+    section {
+      margin-bottom: 2.2rem;
+    }
+    h2 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #6b3e1e;
+      border-left: 4px solid #c47a3a;
+      padding-left: 0.75rem;
+      margin-bottom: 0.9rem;
+    }
+    p {
+      margin-bottom: 0.8rem;
+      color: #3a2a1a;
+    }
+    ul {
+      padding-left: 1.4rem;
+      margin-bottom: 0.8rem;
+    }
+    li {
+      margin-bottom: 0.4rem;
+    }
+    a { color: #c47a3a; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .card {
+      background: #fff;
+      border: 1px solid #e8d9c8;
+      border-radius: 12px;
+      padding: 1.2rem 1.4rem;
+      margin-bottom: 1rem;
+    }
+    .card-title {
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+      font-size: 0.95rem;
+    }
+    .card p { margin-bottom: 0; font-size: 0.9rem; color: #6a5040; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.8rem;
+      color: #a08060;
+      border-top: 1px solid #e8d9c8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🍚 ごはん日和</h1>
+  <p>プライバシーポリシー</p>
+</header>
+
+<main>
+  <p class="updated">最終更新日：2026年5月25日</p>
+
+  <section>
+    <p>「ごはん日和」（以下、「本アプリ」）をご利用いただきありがとうございます。本プライバシーポリシーは、本アプリがお客様の情報をどのように収集・利用・保護するかについて説明します。</p>
+  </section>
+
+  <section>
+    <h2>1. 収集する情報</h2>
+    <p>本アプリは以下の情報を収集します。</p>
+
+    <div class="card">
+      <p class="card-title">匿名ユーザーID</p>
+      <p>アプリ初回起動時に、Firebase匿名認証により自動的に匿名のユーザーIDが生成されます。氏名・メールアドレス・電話番号などの個人情報は一切収集しません。</p>
+    </div>
+
+    <div class="card">
+      <p class="card-title">食事の写真</p>
+      <p>食事診断のためにご提供いただいた写真は、AIによる分析後、Firebaseストレージに保存されます。写真は当該ユーザーのみが閲覧できます。</p>
+    </div>
+
+    <div class="card">
+      <p class="card-title">診断結果データ</p>
+      <p>AIによる栄養診断の結果（グレード・栄養素スコア・コメント等）は、Firebase Firestoreに保存されます。</p>
+    </div>
+
+    <div class="card">
+      <p class="card-title">目標・誕生日（任意）</p>
+      <p>設定画面でご入力いただく目標（ダイエット・筋トレ等）および誕生日（月・日のみ）は、パーソナライズされた診断コメントの生成に使用します。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. 情報の利用目的</h2>
+    <ul>
+      <li>食事写真のAI栄養診断の実施</li>
+      <li>診断履歴の表示・管理</li>
+      <li>週間サマリーおよび栄養バランスの集計・表示</li>
+      <li>目標に応じたパーソナライズドコメントの生成</li>
+      <li>季節・誕生日に応じたキャラクター表示</li>
+      <li>アプリの品質改善・不具合対応</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. 第三者サービスの利用</h2>
+    <p>本アプリは以下の第三者サービスを利用しています。各サービスのプライバシーポリシーもあわせてご確認ください。</p>
+
+    <div class="card">
+      <p class="card-title">Firebase（Google LLC）</p>
+      <p>匿名認証、データベース（Firestore）、ファイルストレージに使用しています。<br>
+      <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase プライバシーポリシー</a></p>
+    </div>
+
+    <div class="card">
+      <p class="card-title">OpenAI（OpenAI, L.L.C.）</p>
+      <p>食事写真の栄養分析にOpenAI APIを使用しています。送信される情報は食事写真と目標設定のみです。<br>
+      <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">OpenAI プライバシーポリシー</a></p>
+    </div>
+
+    <div class="card">
+      <p class="card-title">Google AdMob（Google LLC）</p>
+      <p>アプリ内広告の配信にAdMobを使用しています。広告配信に際して、デバイス情報や広告IDが利用される場合があります。<br>
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>4. カメラ・フォトライブラリへのアクセス</h2>
+    <p>本アプリは食事の写真撮影および選択のため、以下のアクセス許可を求めます。</p>
+    <ul>
+      <li><strong>カメラ</strong>：食事写真の撮影に使用します</li>
+      <li><strong>フォトライブラリ</strong>：保存済み写真の選択に使用します</li>
+    </ul>
+    <p>これらのアクセスは食事診断の目的にのみ使用し、それ以外の用途には使用しません。</p>
+  </section>
+
+  <section>
+    <h2>5. データの保管と削除</h2>
+    <p>収集したデータはFirebase（東京リージョン）に保存されます。ユーザーはアプリ内の履歴画面から個々の診断記録（写真・データ）をいつでも削除できます。</p>
+    <p>アプリを削除した場合、端末内のキャッシュは削除されますが、Firebaseに保存されたデータは残ります。データの完全削除をご希望の場合は、下記お問い合わせ先までご連絡ください。</p>
+  </section>
+
+  <section>
+    <h2>6. セキュリティ</h2>
+    <p>本アプリのデータはFirebaseセキュリティルールにより保護されており、各ユーザーは自身のデータのみにアクセスできます。通信はSSL/TLSにより暗号化されています。</p>
+  </section>
+
+  <section>
+    <h2>7. 子どものプライバシー</h2>
+    <p>本アプリは13歳未満のお子様を対象としておらず、13歳未満の方から意図的に個人情報を収集することはありません。</p>
+  </section>
+
+  <section>
+    <h2>8. プライバシーポリシーの変更</h2>
+    <p>本ポリシーは必要に応じて更新されることがあります。重要な変更がある場合は、アプリのアップデートまたは本ページにてお知らせします。</p>
+  </section>
+
+  <section>
+    <h2>9. お問い合わせ</h2>
+    <p>本プライバシーポリシーに関するご質問・データ削除のご依頼は、以下までお問い合わせください。</p>
+    <p><strong>開発者：</strong>hiroki wachi<br>
+    <strong>メール：</strong><a href="mailto:hezhidashu951@gmail.com">hezhidashu951@gmail.com</a></p>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 ごはん日和. All rights reserved.
+</footer>
+
+</body>
+</html>
